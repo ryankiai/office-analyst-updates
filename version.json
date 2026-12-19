@@ -1,5 +1,5 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "download_url": "https://github.com/ryankiai/office-analyst-updates/releases/download/v1.0.4/OfficeAnalystSetup.exe",
   "notes": "Custom save folder picker, accurate Excel mouse targeting across DPI and zoom levels, professional styled reports with charts and filters, safer session reset, and stability fixes.",
   "revoked_hwids": []
