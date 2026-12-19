@@ -2,5 +2,5 @@
   "version": "1.0.2",
   "download_url": "https://github.com/ryankiai/office-analyst-updates/releases/download/v1.0.1/OfficeAnalystSetup.exe",
   "notes": "Stailibility improvement and bug Fixes",
-  "revoked_hwids": []
+  "revoked_hwids": [5E182507C047671F]
 }
