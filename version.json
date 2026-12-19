@@ -1,5 +1,6 @@
 {
-  "version": "1.0.0",
-  "download_url": "https://github.com/ryankiai/office-analyst-updates/releases/download/v1.0.0/OfficeAnalystSetup.exe",
-  "notes": "Initial production release of Office Analyst Pro."
+  "version": "1.0.1",
+  "download_url": "https://github.com/ryankiai/office-analyst-updates/releases/download/v1.0.1/OfficeAnalystSetup.exe",
+  "notes": "Added remote license protection and expiring trial key support.",
+  "revoked_hwids": []
 }
